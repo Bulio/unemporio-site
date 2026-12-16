@@ -473,3 +473,71 @@ footer a{color:var(--te)}footer .logo{color:var(--te)}footer .logo .cart{backgro
 @media(max-width:640px){body{font-size:16.5px}header.t1 .w{height:auto}.btg{min-height:52px}.eroe-t .tit{font-size:34px}}
 html:root:root .im[style*="gradient"]{background:var(--cr)!important}
 .card .x{display:block;overflow:visible}
+/* ═══ MINIMAL LUMINOSO 16/12/2026 (scelta di Giuliano per TUTTO il sito): bianco, nero morbido, un solo blu (#0066cc),
+   bottoni a pillola, schede senza bordo con ombra leggera, titoli grandi e stretti. Va DOPO bianco.css. ═══ */
+:root,:root:not([data-theme=light]){--bg:#fff;--ca:#fff;--te:#1d1d1f;--de:#515154;--bo:#e5e5ea;--li:#0066cc;--bd:#004f9f;--cr:#f5f5f7;--lib:#eaf3fd;
+--top:#fff;--top2:#fff;--gi:#0066cc;--gib:#004f9f;--ar:#0066cc;--foot:#f5f5f7;--r:22px;
+--sans:-apple-system,BlinkMacSystemFont,"SF Pro Text","Helvetica Neue","Segoe UI",Roboto,Arial,sans-serif;--serif:var(--sans)}
+body{font-family:var(--sans);font-size:18px;line-height:1.6;-webkit-font-smoothing:antialiased;color:var(--te)}
+h1,h2,h3,.tit{font-family:var(--sans);font-weight:700;letter-spacing:-.025em;line-height:1.1}
+h1{letter-spacing:-.035em}
+/* testata */
+.strip{background:#fff;color:#6e6e73;border-bottom:0;font-size:13.5px}
+header.t1{background:rgba(255,255,255,.82);-webkit-backdrop-filter:saturate(180%) blur(20px);backdrop-filter:saturate(180%) blur(20px);border-bottom:1px solid rgba(0,0,0,.06)}
+.logo{color:var(--te);font-size:24px;font-weight:700;letter-spacing:-.03em;text-transform:none}
+.logo .cart{display:none}
+.cerca input{border-radius:999px 0 0 999px;background:var(--cr);border-color:transparent;font-size:17px}
+.cerca button{border-radius:0 999px 999px 0;background:var(--cr);border-color:transparent;color:#515154}
+.cerca:focus-within input,.cerca:focus-within button{border-color:var(--li);background:#fff}
+#ris{border-radius:18px;border:0;box-shadow:0 20px 50px -12px rgba(0,0,0,.22)}
+nav.t2{background:#fff;border-bottom:1px solid rgba(0,0,0,.06)}
+nav.t2 a{border:0;background:transparent;color:#515154;border-radius:999px;font-weight:500}
+nav.t2 a:hover{background:rgba(0,0,0,.05);color:var(--te)}
+nav.t2 a.noi{background:transparent;color:var(--li);font-weight:600}
+nav.t2 a[aria-current]{background:var(--te);color:#fff}
+.tgbar,.srvbar{background:var(--cr);color:var(--te);border-bottom:0;font-weight:500}
+.tgbar:hover,.srvbar:hover{background:#ececf0}
+.tgbar .tgb{background:var(--li);border-radius:999px}
+/* bottoni: pillole */
+.t1-az a.cta,.btg,.bt,.btg.ar,.bt.vuoto,.bt.tg{border-radius:999px;font-weight:600}
+.t1-az a.cta,.btg,.bt{background:var(--li);border-color:var(--li);color:#fff}
+.t1-az a.cta:hover,.btg:hover,.bt:hover{background:var(--bd);border-color:var(--bd)}
+.btg.ar,.bt.vuoto,.bt.tg{background:transparent;color:var(--li);border:2px solid var(--li)}
+.btg.ar:hover,.bt.vuoto:hover{background:var(--li);color:#fff;border-color:var(--li)}
+.btg{min-height:50px}.bt{min-height:54px;font-size:17px}
+/* etichette */
+.bd{background:var(--cr);color:#515154;border-radius:999px;font-weight:600}.bd.noi{background:var(--lib);color:var(--li)}
+.occh-p{color:var(--li);letter-spacing:.01em;text-transform:none;font-weight:600}
+/* schede: niente bordo, ombra morbida, angoli grandi */
+.card,.pc,.met3>div,.rv,.cassa,.libro-x,.ab,.cn a,.lato{border:0;border-radius:var(--r);background:#fff;box-shadow:0 1px 2px rgba(0,0,0,.04),0 10px 30px -18px rgba(0,0,0,.22)}
+.txt{border:0;box-shadow:none;background:transparent}
+.card,.pc,.ab,.cn a,.rv{transition:box-shadow .4s ease,transform .4s cubic-bezier(.2,.7,.2,1)}
+.card:hover,.pc:hover,.ab:hover,.cn a:hover,.rv:hover{box-shadow:0 24px 50px -22px rgba(0,0,0,.28);transform:translateY(-3px)}
+.pc .im,.card .im,.rv-i .im,.sch .im{border-radius:18px;background:var(--cr)}
+.im img,.mi img{box-shadow:0 16px 34px -10px rgba(0,0,0,.35),0 3px 8px rgba(0,0,0,.08);border-radius:4px}
+.card .x,.perche{background:var(--cr);border-radius:14px}
+.card .nm,.pc .nm{font-weight:600;letter-spacing:-.01em;color:var(--te)}
+html:root:root .im.tess.tess.tess.tess{background:var(--cr)!important;color:var(--li)}
+.libri-f,.metodo{background:var(--cr);border-top:0}
+.libri-f .pc{background:transparent;box-shadow:none}
+.aud{background:var(--te);color:#f5f5f7;border-radius:var(--r)}.aud h2{color:#fff}.aud p{color:#c7c7cc}
+.aud .bt{background:#fff;color:var(--te);border-color:#fff}.aud .bt:hover{background:#d2d2d7;border-color:#d2d2d7;color:var(--te)}
+.chips a{border-radius:999px;border-color:transparent;background:var(--cr);color:#515154}
+.chips a:first-child,.chips a.on{background:var(--te);color:#fff;border-color:var(--te)}
+h3.s,h2.rv-h{border-bottom-color:var(--bo)}
+.fila .tt h2{font-size:clamp(24px,3vw,34px)}
+.fila .tt a{color:var(--li);font-weight:600}
+.cat-foto,.striscia{border-radius:var(--r)}
+.met3 .ico{background:var(--lib);color:var(--li);border-radius:999px}
+.sch h1{font-size:clamp(30px,4.4vw,46px)}
+.txt h1{font-size:clamp(34px,5vw,56px)}
+/* piede */
+.su{background:var(--cr);color:#6e6e73;border-top:0}
+footer{background:var(--cr);color:#6e6e73;border-top:0}
+footer a{color:#424245}footer a:hover{color:var(--te)}footer .logo{color:var(--te)}
+.iscr{background:#fff;border-top:1px solid var(--bo)}
+.iscr h2{font-family:var(--sans);font-weight:700;letter-spacing:-.025em;font-size:clamp(28px,4vw,40px)}
+.iscr input[type=email],.iscr select{border-radius:14px;border-color:#d2d2d7;min-height:54px;font-size:18px}
+.iscr .btg{width:100%}
+:focus-visible{outline:3px solid var(--li);outline-offset:3px}
+@media(max-width:640px){body{font-size:17px}}
