@@ -541,3 +541,7 @@ footer a{color:#424245}footer a:hover{color:var(--te)}footer .logo{color:var(--t
 .iscr .btg{width:100%}
 :focus-visible{outline:3px solid var(--li);outline-offset:3px}
 @media(max-width:640px){body{font-size:17px}}
+
+/* 17/12 — saghe: nome della saga e volumi in ordine nella scheda del libro */
+.saga{display:inline-block;margin:4px 0 10px;font-size:15px;font-weight:600;color:#0066cc;background:#eaf3fd;border-radius:999px;padding:4px 14px}
+.saga-ord{padding-left:22px}.saga-ord li{margin:6px 0}.saga-ord b a{color:inherit}
